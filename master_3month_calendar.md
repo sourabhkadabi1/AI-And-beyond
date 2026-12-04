@@ -91,6 +91,16 @@
   - Saturday: Recycle Top Pins 22.1, 24.1, 26.2 + Deploy Cascade Pin 29.4 (*Coding Agent Architecture Spec Sheet*)
   - Sunday: Deploy Week 7 V4 Variants (Pins 30.4, 31.4, 32.4, 33.4) across secondary boards.
 
-### WEEKS 8 TO 12 (Advanced Scaling, Automation & Monetization)
-- **Full calendar topics systematically scheduled across weeks 8-12 as transcribed in the roadmap grid above.**
+### WEEK 8 (Free Domains, No-Code n8n Agents, Passive Systems, Local Second Brain & Blog Revenue) — Status: READY TO PUBLISH
+- **Monday (Post 34 - Web Hosting):** *How to Get a Free Custom Domain in 2026 (GitHub Student Pack, Bundled Plans & Zero-Cost Developer Subdomains)*
+- **Tuesday (Post 35 - AI Agents & Automation):** *Build Your First AI Agent with No Code (n8n) in 2026: Webhooks, Memory & MCP Tool Calling*
+- **Wednesday (Post 36 - MakeMoneyWithAI):** *How to Engineer Passive Income Systems in 2026: Automated Funnels, Digital Assets & Recurring Affiliate Engines*
+- **Thursday (Post 37 - Productivity):** *Build a Local Second Brain with Free AI Tools in 2026 (Obsidian + Ollama + Smart Connections + AnythingLLM)*
+- **Friday (Post 38 - MakeMoneyWithAI):** *How to Make Passive Income from a Tech Blog in 2026: SEO Information Gain, Pinterest Funnel & Ad RPM Math*
+- **Saturday & Sunday (Weekend Pin Recycling Gap):**
+  - Saturday: Recycle Top Pins 22.1, 24.1, 31.1 + Deploy Cascade Pin 34.4 (*Free Domain vs Renewal Trap Sheet*)
+  - Sunday: Deploy Week 8 V4 Variants (Pins 35.4, 36.4, 37.4, 38.4) across secondary boards.
+
+### WEEKS 9 TO 12 (Advanced Scaling, Automation & Monetization)
+- **Full calendar topics systematically scheduled across weeks 9-12 as transcribed in the roadmap grid above.**
 - Each upcoming week will receive its corresponding Deep Research Document, Ready-to-Paste HTML Suite, and Anti-AI Pinterest Playbook.
